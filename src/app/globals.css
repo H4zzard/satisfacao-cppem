@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --b-bg: #0b0f1a;
+  --b-surface: #111827;
+  --b-border: #1f2937;
+  --b-text: #f5f5f5;
+  --b-muted: #94a3b8;
+  --b-primary: #00e63c;
+  --b-primary-text: #0a0a0a;
+  --b-accent: #c9a84c;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+/* Aplica a marca ativa via variáveis CSS */
+.branded {
+  background-color: var(--b-bg);
+  color: var(--b-text);
+}
+.b-surface {
+  background-color: var(--b-surface);
+  border-color: var(--b-border);
+}
+.b-text {
+  color: var(--b-text);
+}
+.b-muted {
+  color: var(--b-muted);
+}
+.b-primary-bg {
+  background-color: var(--b-primary);
+  color: var(--b-primary-text);
+}
+.b-primary-text {
+  color: var(--b-primary);
+}
+.b-border {
+  border-color: var(--b-border);
+}
+.b-accent {
+  color: var(--b-accent);
+}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Animação leve para cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in-up {
+  animation: fadeInUp 0.4s ease both;
+}
